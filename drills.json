@@ -1,0 +1,94 @@
+{
+  "Tennis": [
+    {
+      "goal": "Strength",
+      "equipment": "10kg dumbbells, dumbbell",
+      "difficulty": "Intermediate",
+      "title": "Dumbbell Forehand Swings",
+      "description": "Hold dumbbells, practice forehand swing motion 3 sets of 12 reps. Focus on controlled rotation."
+    },
+    {
+      "goal": "Skill",
+      "equipment": "None",
+      "difficulty": "Beginner",
+      "title": "Footwork Ladder Drill",
+      "description": "Move through ladder focusing on quick feet, 5 rounds. Start slowly then increase speed."
+    },
+    {
+      "goal": "Endurance",
+      "equipment": "None",
+      "difficulty": "Advanced",
+      "title": "Court Sprints",
+      "description": "Sprint from baseline to net and back for 8 rounds, rest 60s between rounds."
+    },
+    {
+      "goal": "Skill",
+      "equipment": "Resistance bands, bands",
+      "difficulty": "Intermediate",
+      "title": "Band Assisted Volley Reach",
+      "description": "Attach light band to waist; perform volley reach movements to simulate quick lateral reach. 3 sets of 30s."
+    }
+  ],
+  "Football": [
+    {
+      "goal": "Skill",
+      "equipment": "None",
+      "difficulty": "Beginner",
+      "title": "Cone Dribbling",
+      "description": "Weave through cones with the ball using both feet for 4 sets of 2 minutes."
+    },
+    {
+      "goal": "Strength",
+      "equipment": "Resistance bands, bands",
+      "difficulty": "Intermediate",
+      "title": "Band Resisted Squat Jumps",
+      "description": "Place band around thighs and perform 3 sets of 10 explosive squat jumps."
+    },
+    {
+      "goal": "Endurance",
+      "equipment": "None",
+      "difficulty": "Advanced",
+      "title": "Interval Shuttle Runs",
+      "description": "20m shuttle runs with 30s rest; 12 repeats."
+    }
+  ],
+  "Basketball": [
+    {
+      "goal": "Skill",
+      "equipment": "None",
+      "difficulty": "Beginner",
+      "title": "Form Shooting",
+      "description": "Close-range shots focusing on form: 5 sets of 10 shots."
+    },
+    {
+      "goal": "Endurance",
+      "equipment": "None",
+      "difficulty": "Advanced",
+      "title": "Suicides",
+      "description": "Full-court sprint intervals: 6 repeats with 90s rest."
+    },
+    {
+      "goal": "Strength",
+      "equipment": "10kg dumbbells, dumbbell",
+      "difficulty": "Intermediate",
+      "title": "Dumbbell Goblet Squats",
+      "description": "Hold a dumbbell or kettlebell and perform 3 sets of 8-10 reps to build leg strength."
+    }
+  ],
+  "General": [
+    {
+      "goal": "Endurance",
+      "equipment": "None",
+      "difficulty": "Beginner",
+      "title": "Jump Rope",
+      "description": "Basic jump rope intervals: 5 rounds of 60s work / 30s rest."
+    },
+    {
+      "goal": "Strength",
+      "equipment": "Bodyweight, None",
+      "difficulty": "Beginner",
+      "title": "Push-up Progression",
+      "description": "3 sets of push-ups to near-failure; adjust with knees if needed."
+    }
+  ]
+}
